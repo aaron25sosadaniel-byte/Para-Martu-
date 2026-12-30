@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#fff7f8">
+<title>Para Martina ❤️</title>
+<style>
+:root{--rose:#bd6479;--ink:#59434a;--paper:#fffaf9;--pink:#f7e4e8}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:linear-gradient(160deg,#fff8f8,#f7e9ed);color:var(--ink);font-family:Georgia,'Times New Roman',serif}
+main{width:min(760px,100%);margin:auto;padding:22px 16px 56px}
+.hero{min-height:88vh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:28px 18px}
+.eyebrow{letter-spacing:.22em;text-transform:uppercase;font:12px Arial,sans-serif;color:#a96a7a}
+h1{font-size:clamp(42px,10vw,72px);font-weight:normal;color:var(--rose);margin:16px 0}
+.sub{font-style:italic;font-size:20px;max-width:480px;line-height:1.5}
+button,.linkbtn{border:0;border-radius:999px;background:var(--rose);color:white;padding:14px 26px;font-size:15px;letter-spacing:.04em;margin-top:25px;cursor:pointer;text-decoration:none;box-shadow:0 8px 22px #bd647933}
+.heart{font-size:30px;color:var(--rose);margin-top:18px}
+section{background:#fffdfc;border:1px solid #f0dce1;border-radius:24px;padding:clamp(22px,5vw,42px);margin:24px 0;box-shadow:0 12px 34px #7d4d5b0d}
+h2{text-align:center;color:var(--rose);font-size:30px;font-weight:normal;margin:0 0 24px}
+.letter{font-size:18px;line-height:1.85;white-space:pre-line}
+.sign{text-align:right;color:var(--rose);font-style:italic;font-size:19px;margin-top:25px}
+.gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.gallery img{width:100%;height:260px;object-fit:cover;border-radius:15px;background:var(--pink);box-shadow:0 4px 15px #54313a12}
+.gallery img:first-child{grid-column:span 2;height:340px}
+.end{text-align:center;font-size:18px;line-height:1.7}
+footer{text-align:center;color:#a77b85;font:12px Arial,sans-serif;margin-top:30px}
+@media(max-width:480px){.gallery img{height:190px}.gallery img:first-child{height:260px}}
+
+.memory-card{position:relative;border:1px solid #efd3da;border-radius:17px;padding:0;overflow:hidden;min-height:220px;background:#f6e4e9;cursor:pointer;box-shadow:0 5px 16px #6e394512}
+.memory-card img{display:block;width:100%;height:100%;min-height:220px;object-fit:cover;opacity:0;transition:opacity .35s ease}
+.memory-card .cover{position:absolute;inset:0;z-index:2;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:9px;background:linear-gradient(145deg,#f9e9ed,#f1d4dc);color:#a4536b;font:normal 20px Georgia,serif;transition:opacity .3s ease}
+.memory-card .cover-heart{font-size:38px}
+.memory-card .cover small{font:11px Arial,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:#a77b85}
+.memory-card.open .cover{opacity:0;pointer-events:none}
+.memory-card.open img{opacity:1}
+.memory-card:focus-visible{outline:3px solid #bd6479;outline-offset:3px}
+@media(max-width:480px){.memory-card,.memory-card img{min-height:180px}}
+</style>
+</head>
+<body>
+<main>
+  <header class="hero">
+    <div class="eyebrow">Unas palabras para vos</div>
+    <h1>Para Martina <span aria-hidden="true">♡</span></h1>
+    <p class="sub">Hay recuerdos que merecen ser guardados con cariño.</p>
+    <div class="heart">♥</div>
+    <button onclick="document.getElementById('carta').scrollIntoView({behavior:'smooth'})">Abrir mi carta</button>
+  </header>
+  <section id="carta">
+    <h2>Una carta para vos</h2>
+    <div class="letter">No sé qué nos espera más adelante, Martina. No sé si nuestros caminos volverán a cruzarse de la misma manera, pero si algún día la vida nos da otra oportunidad, ojalá podamos escribir una historia diferente, con más amor, comprensión, paciencia y menos errores.
+
+Solo quería que supieras que, a pesar de todo, todavía hay una parte de mí que te guarda mucho cariño.
+
+Quiero que empieces este año sin rencores, con tranquilidad y con una sonrisa.
+
+Gracias por estos tres años. Y quién sabe, quizás algún día podamos volver a coincidir. ❤️</div>
+    <div class="sign">Con cariño, siempre.</div>
+  </section>
+  <section>
+    <h2>Nuestros recuerdos</h2>
+    <p style="text-align:center;line-height:1.6;color:#98717b">Cada tapita guarda un momento. Tocá una para descubrir la foto. ♡</p>
+    <div class="gallery">
+      <button class="memory-card" type="button" aria-expanded="false" onclick="revealMemory(this)"><span class="cover"><span class="cover-heart">♡</span><span>Recuerdo 1</span><small>Tocá para abrir</small></span><img src="fotos/recuerdo-01.jpg" alt="Recuerdo compartido 1"></button>
+      <button class="memory-card" type="button" aria-expanded="false" onclick="revealMemory(this)"><span class="cover"><span class="cover-heart">♡</span><span>Recuerdo 2</span><small>Tocá para abrir</small></span><img src="fotos/recuerdo-02.jpg" alt="Recuerdo compartido 2"></button>
+      <button class="memory-card" type="button" aria-expanded="false" onclick="revealMemory(this)"><span class="cover"><span class="cover-heart">♡</span><span>Recuerdo 3</span><small>Tocá para abrir</small></span><img src="fotos/recuerdo-03.jpg" alt="Recuerdo compartido 3"></button>
+      <button class="memory-card" type="button" aria-expanded="false" onclick="revealMemory(this)"><span class="cover"><span class="cover-heart">♡</span><span>Recuerdo 4</span><small>Tocá para abrir</small></span><img src="fotos/recuerdo-04.jpg" alt="Recuerdo compartido 4"></button>
+      <button class="memory-card" type="button" aria-expanded="false" onclick="revealMemory(this)"><span class="cover"><span class="cover-heart">♡</span><span>Recuerdo 5</span><small>Tocá para abrir</small></span><img src="fotos/recuerdo-05.jpg" alt="Recuerdo compartido 5"></button>
+      <button class="memory-card" type="button" aria-expanded="false" onclick="revealMemory(this)"><span class="cover"><span class="cover-heart">♡</span><span>Recuerdo 6</span><small>Tocá para abrir</small></span><img src="fotos/recuerdo-06.jpg" alt="Recuerdo compartido 6"></button>
+      <button class="memory-card" type="button" aria-expanded="false" onclick="revealMemory(this)"><span class="cover"><span class="cover-heart">♡</span><span>Recuerdo 7</span><small>Tocá para abrir</small></span><img src="fotos/recuerdo-07.jpg" alt="Recuerdo compartido 7"></button>
+      <button class="memory-card" type="button" aria-expanded="false" onclick="revealMemory(this)"><span class="cover"><span class="cover-heart">♡</span><span>Recuerdo 8</span><small>Tocá para abrir</small></span><img src="fotos/recuerdo-08.jpg" alt="Recuerdo compartido 8"></button>
+      <button class="memory-card" type="button" aria-expanded="false" onclick="revealMemory(this)"><span class="cover"><span class="cover-heart">♡</span><span>Recuerdo 9</span><small>Tocá para abrir</small></span><img src="fotos/recuerdo-09.jpg" alt="Recuerdo compartido 9"></button>
+      <button class="memory-card" type="button" aria-expanded="false" onclick="revealMemory(this)"><span class="cover"><span class="cover-heart">♡</span><span>Recuerdo 10</span><small>Tocá para abrir</small></span><img src="fotos/recuerdo-10.jpg" alt="Recuerdo compartido 10"></button>
+    </div>
+  </section>
+  <section class="end">
+    <div class="heart">♡</div>
+    <p>Gracias por haber sido parte de mi historia.</p>
+    <p>Que este nuevo año nos encuentre con paz, buenos deseos y sin rencores.</p>
+  </section>
+  <footer>Hecho con cariño · Para Martina</footer>
+</main>
+<script>
+function revealMemory(card){
+  const opened = card.classList.toggle('open');
+  card.setAttribute('aria-expanded', String(opened));
+}
+</script>
+</body>
+</html>
